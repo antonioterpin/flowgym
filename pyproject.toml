@@ -80,7 +80,7 @@ dev-cuda12 = [
 [project.optional-dependencies]
 docs = [
     "Sphinx==9.0.4",
-    "myst-parser==5.1.0",
+    "myst-parser==5.2.0",
     "sphinx-rtd-theme==3.1.0",
 ]
 
