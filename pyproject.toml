@@ -52,7 +52,7 @@ dev = [
     # paper-faithful per-field peak-displacement normalisation used by
     # train_kinematic.yaml (replaces the earlier linear-scale calibration).
     "synthpix>=0.4.0",
-    "pre-commit==4.0.1",
+    "pre-commit==4.7.0",
     "snowballstemmer",
     "pytest==9.2.0",
     "wandb>=0.16,<1.0",
