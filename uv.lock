@@ -738,7 +738,7 @@ wheels = [
 
 [[package]]
 name = "flow-gym-suite"
-version = "0.2.1"
+version = "0.3.0"
 source = { editable = "." }
 dependencies = [
     { name = "flax" },
@@ -747,6 +747,7 @@ dependencies = [
     { name = "pip" },
     { name = "robo-goggles" },
     { name = "scipy" },
+    { name = "synthpix" },
     { name = "typeguard" },
 ]
 
@@ -830,6 +831,7 @@ requires-dist = [
     { name = "scipy", specifier = ">=1.11.0" },
     { name = "sphinx", marker = "extra == 'docs'", specifier = "==9.0.4" },
     { name = "sphinx-rtd-theme", marker = "extra == 'docs'", specifier = "==3.1.0" },
+    { name = "synthpix", specifier = ">=0.4.0" },
     { name = "synthpix", extras = ["hf"], marker = "extra == 'hf'", specifier = ">=0.4.0" },
     { name = "torch", marker = "extra == 'other-methods'", specifier = ">=1.13.1" },
     { name = "torchvision", marker = "extra == 'other-methods'", specifier = ">=0.14.1" },

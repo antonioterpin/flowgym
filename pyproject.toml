@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "flow-gym-suite"
-version = "0.2.1"
+version = "0.3.0"
 description = "Flow Gym is a toolkit for research and deployment in flow quantification inspired by OpenAI Gym and Stable-Baselines3."
 readme = "README.md"
 license = { file = "LICENSE" }
@@ -32,6 +32,7 @@ dependencies = [
     "pip>=26.1",
     "scipy>=1.11.0",
     "typeguard>=4.4",
+    "synthpix>=0.4.0",
 ]
 
 [project.urls]
