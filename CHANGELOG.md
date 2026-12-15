@@ -19,6 +19,7 @@ notebooks may need to be aware of.
 
 - Updated locked estimator dependencies, including OpenCV 5.1, PyTorch 2.15,
   and pyoptflow 1.5, along with SciPy 1.17.1 and NumPy 2.4.6.
+- Updated locked network and download dependencies to patched releases.
 - Updated development and documentation tools. Removed obsolete OpenCV
   type-check suppressions and aligned the identity transform's docstring
   with the updated docstring checker.
