@@ -13,11 +13,10 @@ TargetTransform = Callable[[jax.Array], jax.Array]
 
 
 def _identity(x: jax.Array, **_: Any) -> jax.Array:
-    """Return input unchanged.
+    """Return input unchanged, ignoring additional keyword arguments.
 
     Args:
         x: Input array.
-        **_: Ignored keyword arguments.
 
     Returns:
         Input array unchanged.

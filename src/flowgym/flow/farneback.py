@@ -99,10 +99,10 @@ class FarnebackEstimator(FlowFieldEstimator):
             # Convert to numpy array
             img1 = np.asarray(img1)
             img2 = np.asarray(img2)
-            flows[i, ...] = cv2.calcOpticalFlowFarneback(  # pyright: ignore[reportCallIssue]
+            flows[i, ...] = cv2.calcOpticalFlowFarneback(
                 prev=img1,
                 next=img2,
-                flow=None,  # pyright: ignore[reportArgumentType]
+                flow=None,
                 pyr_scale=self.pyr_scale,
                 levels=self.levels,
                 winsize=self.winsize,
